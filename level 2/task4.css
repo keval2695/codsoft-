@@ -1,0 +1,129 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.home{
+    padding:20px;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  background-color: #f8f9fa;
+  line-height: 1.6;
+}
+a {
+  
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+
+header {
+  background: #222;
+  color: #fff;
+  padding: 1rem 2rem;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav a {
+  color: #fff;
+  font-weight: 500;
+}
+
+
+section {
+  padding: 80px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+.home-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  min-height: 100vh;
+  padding-top: 120px;
+}
+.profile-photo {
+  border-radius: 50%;
+  width: 180px;
+  height: 180px;
+  object-fit:cover;
+  border: 4px solid #007bff;
+}
+.home-content {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+
+.about-section h3 {
+  margin-top: 20px;
+}
+.about-section ul {
+  list-style: disc;
+  margin-left: 20px;
+}
+.projects-section h2 {
+  padding-bottom: 10px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.project-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  transition-property: all;
+  transition-duration: 90ms;
+  transition-timing-function: linear;
+
+}
+
+.project-card h3:hover {
+  font-size:1.2rem ;
+  
+}
+.project-card p:hover {
+  
+  font-size:1.1rem ;
+}
+
+.project-card h3 {
+  color: #007bff;
+}
+
+
+.contact-section a {
+  font-weight: bold;
+}
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: #fff;
+  margin-top: 40px;
+}
